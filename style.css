@@ -2361,3 +2361,10 @@ button {
     }
 
 }
+
+
+/* Internal project visual (no screenshots) */
+.project-visual-internal { display: flex; flex-direction: column; justify-content: center; gap: 12px; min-height: 340px; padding: 40px; background: var(--surface); border: 1px solid var(--line); font-family: "DM Mono", monospace; }
+.project-visual-internal span { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.project-visual-internal strong { font-size: 15px; font-weight: 500; color: var(--ink); }
+.project-visual-internal i { display: block; width: 1px; height: 22px; background: var(--line-dark); }
